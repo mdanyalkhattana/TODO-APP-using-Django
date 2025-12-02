@@ -1,0 +1,31 @@
+body {
+    background-color: #f8f9fa; /* Light gray background */
+}
+
+h2 {
+    color: #343a40; /* Dark heading color */
+}
+
+table {
+    background-color: #ffffff; /* White table background */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+table th {
+    background-color: #343a40;
+    color: #ffffff;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+
+.btn-sm {
+    margin-right: 5px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
